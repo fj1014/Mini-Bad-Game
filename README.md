@@ -75,11 +75,11 @@ Game features:
 | Health system and health bar | 3 |
 | Player sword attack and swing | 3-4 |
 | Enemy AI (patrol, chase, attack) | 6 |
-| Building the level generator(finder some one that had made a template for it) | 1 |
+| Building the level generator(finding some one that had made a template for it and trying to use it) | 2 |
 | Setting up the the level generator| 2 |
 | Setting up the NavMesh and placing enemies | 2 |
 | Playtesting and bugfixing | 3 |
-| **All** | **29-32** |
+| **All** | **30-33** |
 
 ## Known Issues
 
