@@ -3,12 +3,12 @@
 *Visual*
 
 ![Gameplay](Images/gameplay.gif)
+<img width="1483" height="757" alt="image" src="https://github.com/user-attachments/assets/f50d3998-2638-49ea-9a88-5058dfb46994" />
 
-> Add a screenshot or GIF of the game at `Images/gameplay.gif` (or change the path above).
 
 ## Overview of the Game
 
-The idea of the project is a first-person dungeon crawler in the vein of Dark Souls, scaled down to a very small project (hence the name *Bad Souls* in the scene). The player explores a two-floor stone dungeon on foot, fighting off patrolling enemies with a sword. Enemies walk set routes, notice the player when they get close and have a line of sight, then chase and attack. The goal is to survive and cut down every enemy in the dungeon. Genre of the game is a first-person melee action game.
+The idea of the project was  a first-person dungeon crawler in the vein of Dark Souls, scaled down to a very small project (hence the name *Bad Souls* in the scene). The player explores a two-floor stone dungeon on foot, fighting off patrolling enemies with a sword. Enemies walk set routes, notice the player when they get close and have a line of sight, then chase and attack. The goal is to survive and cut down every enemy in the dungeon. Genre of the game is a first-person melee action game.
 
 The main parts of the game are:
 
@@ -67,8 +67,6 @@ Check the license of each asset pack before reusing them in your own project.
 
 ## Time Spent
 
-> Fill in your own numbers, these are placeholders.
-
 | Task | Time it Took (in hours) |
 |---|---|
 | Setting up Unity, making a project in GitHub | 5 |
@@ -91,6 +89,7 @@ It is a bad game after all:
 - The player freezes when they die, with no death screen or restart
 - The mouse stays locked to the window the whole time, so there is no menu or pause
 - Attacks use the camera's centre line, so it can feel unforgiving at the edges of the sword swing
+- And the colliders or some thing are broken, so the enemies are the only ones that can deal damage.
 
 ## References
 
