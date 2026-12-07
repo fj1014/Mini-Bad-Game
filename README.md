@@ -64,7 +64,7 @@ Game features:
 - Sword models: PurePoly Free Swords
 - Starter Assets (First Person and Third Person controllers) from Unity
   
-## Time Spent
+## Time Table 
 
 | Task | Time it Took (in hours) |
 |---|---|
