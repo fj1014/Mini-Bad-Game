@@ -62,9 +62,7 @@ Game features:
 - Player and enemy character model: Adventurer by madtrollstudio
 - Sword models: PurePoly Free Swords
 - Starter Assets (First Person and Third Person controllers) from Unity
-
-Check the license of each asset pack before reusing them in your own project.
-
+  
 ## Time Spent
 
 | Task | Time it Took (in hours) |
