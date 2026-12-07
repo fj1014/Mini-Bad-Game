@@ -8,7 +8,7 @@
 
 ## Overview of the Game
 
-The idea of the project was  a first-person dungeon crawler in the vein of Dark Souls, scaled down to a very small project (hence the name *Bad Souls* in the scene). The player explores a two-floor stone dungeon on foot, fighting off patrolling enemies with a sword. Enemies walk set routes, notice the player when they get close and have a line of sight, then chase and attack. The goal is to survive and cut down every enemy in the dungeon. Genre of the game is a first-person melee action game.
+The idea was to make a small first-person dungeon crawler inspired by Dark Souls (hence the name Bad Souls in the scene). The player explores a two-floor stone dungeon on foot, fighting off patrolling enemies with a sword. Enemies walk set routes, notice the player when they get close and have a line of sight, then chase and attack. The goal is to survive and cut down every enemy in the dungeon.
 
 The main parts of the game are:
 
@@ -17,6 +17,7 @@ The main parts of the game are:
 - **Enemies** – 16 enemies placed around the dungeon, each with 20 health. They patrol between points, chase the player when spotted and hit for 10 damage. The player can dodge a hit by moving away before it lands.
 - **Dungeon** – a two-floor level built from modular dungeon pieces, with stairs, pillars, gates and torches. It is generated from a text map by an editor tool.
 - **Health and Health Bar** – both the player and the enemies use the same health system, and the player's health is shown with a smooth sliding bar on the screen.
+- 
 
 Game features:
 
@@ -51,9 +52,9 @@ Game features:
 
 - **FirstPersonController** – used for walking, sprinting, jumping and looking around, and for sending the movement values to the animator
 - **PlayerAttack** – used for the right click attack, the sword swing and for damaging what the player is looking at
-- **Enemycontroller** – used for enemy patrolling, spotting and chasing the player, attacking and the death animation, using a NavMeshAgent
-- **Health** – keeps track of health for any object, handles damage and healing, and tells other scripts when the health changes or the object dies
-- **HealthBar** – listens to the player's health and moves the on-screen slider smoothly to match
+- **Enemycontroller** – Handles enemy patrols, chasing, attacking and dying. Uses a NavMeshAgent.
+- **Health** – Handles health, damage and healing for the player and enemies.
+- **HealthBar** – Handles health, damage and healing for the player and enemies.
 - **LevelGenerator** (editor only) – builds the dungeon from a text layout. Use it from the top menu under *Tools > Bad Souls > Build Level*, and *Delete Generated Level* to remove it again
 
 ### Assets
